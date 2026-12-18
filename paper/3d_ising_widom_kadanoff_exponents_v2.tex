@@ -45,11 +45,13 @@ heat above the critical temperature and the energy fluctuations below it are gov
 Josephson's $2-d\nu$ whenever $E\le 3/2$; when $E>3/2$ both stay bounded. Together with the known magnetization and critical-isotherm exponents, this establishes the equality
 of the exponents above and below the critical temperature and the Fisher, Widom and magnetic hyperscaling relations, and, whenever $E\le3/2$, the
 Rushbrooke, Griffiths and Josephson relations: the critical-exponent form of the Widom--Kadanoff scaling hypothesis for the
-three-dimensional Ising model, with the specific-heat relations conditional on $E\le3/2$.
+three-dimensional Ising model, with the specific-heat relations conditional on $E\le3/2$. To the extent permitted by Lean 4 (Mathlib), these results are formalized in Lean.\footnotemark[2]
 \end{abstract}
 \footnotetext[1]{\raggedright Public chronology (all times UTC).\\
-2026-12-18, 08:45 UTC --- v1 (Zenodo / DataCite DOI): Registered \href{https://doi.org/10.5281/zenodo.25373680}{doi:10.5281/zenodo.25373680} (latest version at \href{https://doi.org/10.5281/zenodo.25373679}{doi:10.5281/zenodo.25373679}); GitHub (tag v1): \url{https://github.com/david44hello/paper_3d-ising-widom-kadanoff-exponents}}
-\setcounter{footnote}{1}
+2026-12-18, 08:45 UTC --- v1 (Zenodo / DataCite DOI): Registered \href{https://doi.org/10.5281/zenodo.25373680}{doi:10.5281/zenodo.25373680} (latest version at \href{https://doi.org/10.5281/zenodo.25373679}{doi:10.5281/zenodo.25373679}); GitHub (tag v1): \url{https://github.com/david44hello/paper_3d-ising-widom-kadanoff-exponents}\\
+2026-12-18, 09:35 UTC --- v2 (this version; Zenodo / DataCite DOI): Registered \href{https://doi.org/10.5281/zenodo.25376206}{doi:10.5281/zenodo.25376206}; GitHub (tag v2): added Lean 4 formalization (scope and Lean source in footnote~2).}
+\footnotetext[2]{\raggedright The deductions of this paper's main results from its lattice estimates are formalized in Lean 4 with zero custom axioms and checked with lake comparator using nanoda 0.4.32. Lean source: \url{https://github.com/david44hello/paper_3d-ising-widom-kadanoff-exponents/tree/v2/lean} (Details: Theorems 1.1, 1.2 and 4.1, the identities and inequalities of Corollary 1.3 after substitution, and the bounds of Remarks 1.4 and 4.2 are verified from the Ising-model estimates of Sections 2--4, which enter as explicit hypotheses together with the results of \cite{Goel}, \cite{GoelOrd}, \cite{DCT} and \cite{AizIII} cited in the paper; the Ising model is not in Lean's library.)}
+\setcounter{footnote}{2}
 
 \setcounter{tocdepth}{1}
 \tableofcontents
@@ -3668,7 +3670,7 @@ $1/A_h$ cancel $A_h^2$, giving \eqref{eq:rj-goal}.
 \end{proof}
 
 \section*{Acknowledgments}
-This work was done overwhelmingly by AI models, under author's supervision and/or steer, variously using Anthropic's Claude, OpenAI's ChatGPT and Google's Gemini. The author stands behind every claim in this paper and assumes full responsibility for its correctness.
+This work was done overwhelmingly by AI models, under author's supervision and/or steer, variously using Anthropic's Claude, OpenAI's ChatGPT and Google's Gemini. The author stands behind every result in this paper and assumes full responsibility for its correctness.
 
 \begin{thebibliography}{99}
 

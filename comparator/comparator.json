@@ -1,0 +1,38 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "IsingScalingLaws",
+  "definition_names": [],
+  "theorem_names": [
+    "IsingScalingLaws.cor_1_3_a",
+    "IsingScalingLaws.cor_1_3_b",
+    "IsingScalingLaws.rem_1_4_E_le_three_sub_two_delta",
+    "IsingScalingLaws.prop_4_5",
+    "IsingScalingLaws.prop_4_9",
+    "IsingScalingLaws.thm_4_1",
+    "IsingScalingLaws.rem_4_2",
+    "IsingScalingLaws.prop_3_2",
+    "IsingScalingLaws.thm_3_30_xi_upper",
+    "IsingScalingLaws.lemma_3_3_chi",
+    "IsingScalingLaws.lemma_3_3_tail",
+    "IsingScalingLaws.thm_1_2",
+    "IsingScalingLaws.prop_3_8_bridge",
+    "IsingScalingLaws.thm_1_2_rounded",
+    "IsingScalingLaws.prop_3_29_bridge",
+    "IsingScalingLaws.thm_1_2_deep",
+    "IsingScalingLaws.prop_2_7",
+    "IsingScalingLaws.thm_2_1_i",
+    "IsingScalingLaws.thm_2_1_ii",
+    "IsingScalingLaws.thm_2_1_iii",
+    "IsingScalingLaws.tension_hypotheses_consistent",
+    "IsingScalingLaws.lowT_hypotheses_consistent",
+    "IsingScalingLaws.rounded_hypotheses_consistent",
+    "IsingScalingLaws.deep_hypotheses_consistent",
+    "IsingScalingLaws.heat_hypotheses_consistent"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": true
+}
