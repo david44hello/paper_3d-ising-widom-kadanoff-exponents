@@ -9,7 +9,7 @@ Only 32-byte SHA-256 hashes left the author's workstation to obtain these proofs
 - **Proof Package Generated:** `2026-12-23 01:36:43 UTC`
 - **Manifest (`SHA256SUMS.txt`) SHA-256:** `89a360b20333c85e93b15edb074e0e87d219929966afa560987a4e6f4091a26f`
 - **RFC 3161 Trusted Timestamp (Instant UTC):** **VERIFIED — 2026-12-23 01:36:36 UTC** (signed by DigiCert, serial `0x55F485AA779B0C4283004BA5C47A6B21`; verified locally with OpenSSL against system CA root bundle)
-- **OpenTimestamps (Bitcoin Blockchain):** **Pending Bitcoin confirmation — submitted 2026-12-23 01:36 UTC** (4 public Bitcoin calendar(s) committed; Bitcoin block inclusion typically completes in 1–2 hours; not yet Bitcoin-confirmed)
+- **OpenTimestamps (Bitcoin Blockchain):** **Confirmed in Bitcoin block #981260 at 2026-12-23 02:16:05 UTC** (block hash `00000000000000000000e0d7807078bbddbc551c1b5f9ab4f5cfcb76d1c66d15`; cryptographically verified merkle root)
 
 ## Certified Files & Exact SHA-256 Fingerprints
 | File | Size (bytes) | SHA-256 |
@@ -20,8 +20,8 @@ Only 32-byte SHA-256 hashes left the author's workstation to obtain these proofs
 ## Cryptographic Proof Files in This Folder
 - **RFC 3161 (`.tsr`):** `SHA256SUMS.txt.tsr` certifies `SHA256SUMS.txt` (SHA-256 `89a360b20333c85e93b15edb074e0e87d219929966afa560987a4e6f4091a26f`) at **`2026-12-23 01:36:36 UTC`** via DigiCert (`http://timestamp.digicert.com`), status: **VERIFIED**.
 - **RFC 3161 (`.tsr`):** `3d_ising_widom_kadanoff_exponents_v4.pdf.tsr` certifies `3d_ising_widom_kadanoff_exponents_v4.pdf` (SHA-256 `b18941bdfe4d10ecabfa1cb7004884104524ff58063811af8cc97e8f4ab8cf78`) at **`2026-12-23 01:36:36 UTC`** via DigiCert (`http://timestamp.digicert.com`), status: **VERIFIED**.
-- **OpenTimestamps (`.ots`):** `SHA256SUMS.txt.ots` certifies `SHA256SUMS.txt` (SHA-256 `89a360b20333c85e93b15edb074e0e87d219929966afa560987a4e6f4091a26f`) — **Pending Bitcoin confirmation — submitted 2026-12-23 01:36 UTC** (calendars: `https://alice.btc.calendar.opentimestamps.org`, `https://bob.btc.calendar.opentimestamps.org`, `https://btc.calendar.catallaxy.com`, `https://finney.calendar.eternitywall.com`).
-- **OpenTimestamps (`.ots`):** `3d_ising_widom_kadanoff_exponents_v4.pdf.ots` certifies `3d_ising_widom_kadanoff_exponents_v4.pdf` (SHA-256 `b18941bdfe4d10ecabfa1cb7004884104524ff58063811af8cc97e8f4ab8cf78`) — **Pending Bitcoin confirmation — submitted 2026-12-23 01:36 UTC** (calendars: `https://alice.btc.calendar.opentimestamps.org`, `https://bob.btc.calendar.opentimestamps.org`, `https://btc.calendar.catallaxy.com`, `https://finney.calendar.eternitywall.com`).
+- **OpenTimestamps (`.ots`):** `SHA256SUMS.txt.ots` certifies `SHA256SUMS.txt` (SHA-256 `89a360b20333c85e93b15edb074e0e87d219929966afa560987a4e6f4091a26f`) — **Confirmed in Bitcoin block #981260 at `2026-12-23 02:16:05 UTC`** (block `00000000000000000000e0d7807078bbddbc551c1b5f9ab4f5cfcb76d1c66d15`).
+- **OpenTimestamps (`.ots`):** `3d_ising_widom_kadanoff_exponents_v4.pdf.ots` certifies `3d_ising_widom_kadanoff_exponents_v4.pdf` (SHA-256 `b18941bdfe4d10ecabfa1cb7004884104524ff58063811af8cc97e8f4ab8cf78`) — **Confirmed in Bitcoin block #981260 at `2026-12-23 02:16:05 UTC`** (block `00000000000000000000e0d7807078bbddbc551c1b5f9ab4f5cfcb76d1c66d15`).
 
 ## Public Links & Third-Party Web Archives
 - **Zenodo:** https://doi.org/10.5281/zenodo.25548470
